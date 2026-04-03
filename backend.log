@@ -1,0 +1,255 @@
+INFO:     Started server process [4043]
+INFO:     Waiting for application startup.
+2026-04-01 10:48:27,201 [INFO] __main__: 🚀 Starting Stock Signal Backend...
+2026-04-01 10:48:27,201 [INFO] __main__: 📡 Connecting to Angel One API...
+2026-04-01 10:48:27,482 [INFO] httpx: HTTP Request: POST https://apiconnect.angelone.in/rest/auth/angelbroking/user/v1/loginByPassword "HTTP/1.1 200 "
+2026-04-01 10:48:27,483 [INFO] angelone_client: ✅ Angel One login successful!
+2026-04-01 10:48:27,483 [INFO] __main__: ✅ Connected to Angel One (LTP) + yfinance (Historical)!
+2026-04-01 10:48:27,483 [INFO] __main__:   Loading data for NIFTY...
+2026-04-01 10:48:27,804 [INFO] angelone_client: 📊 NIFTY (^NSEI): 60 candles loaded via yfinance
+2026-04-01 10:48:27,804 [INFO] __main__:   ✅ NIFTY: 60 candles loaded
+2026-04-01 10:48:27,804 [INFO] __main__:   Loading data for BANKNIFTY...
+2026-04-01 10:48:27,864 [INFO] angelone_client: 📊 BANKNIFTY (^NSEBANK): 60 candles loaded via yfinance
+2026-04-01 10:48:27,864 [INFO] __main__:   ✅ BANKNIFTY: 60 candles loaded
+2026-04-01 10:48:27,864 [INFO] __main__:   Loading data for RELIANCE...
+2026-04-01 10:48:27,965 [INFO] angelone_client: 📊 RELIANCE (RELIANCE.NS): 61 candles loaded via yfinance
+2026-04-01 10:48:27,965 [INFO] __main__:   ✅ RELIANCE: 61 candles loaded
+2026-04-01 10:48:27,965 [INFO] __main__:   Loading data for TCS...
+2026-04-01 10:48:28,061 [INFO] angelone_client: 📊 TCS (TCS.NS): 61 candles loaded via yfinance
+2026-04-01 10:48:28,061 [INFO] __main__:   ✅ TCS: 61 candles loaded
+2026-04-01 10:48:28,061 [INFO] __main__:   Loading data for INFY...
+2026-04-01 10:48:28,168 [INFO] angelone_client: 📊 INFY (INFY.NS): 61 candles loaded via yfinance
+2026-04-01 10:48:28,168 [INFO] __main__:   ✅ INFY: 61 candles loaded
+2026-04-01 10:48:28,168 [INFO] __main__:   Loading data for HDFCBANK...
+2026-04-01 10:48:28,264 [INFO] angelone_client: 📊 HDFCBANK (HDFCBANK.NS): 61 candles loaded via yfinance
+2026-04-01 10:48:28,264 [INFO] __main__:   ✅ HDFCBANK: 61 candles loaded
+2026-04-01 10:48:28,264 [INFO] __main__:   Loading data for ICICIBANK...
+2026-04-01 10:48:28,364 [INFO] angelone_client: 📊 ICICIBANK (ICICIBANK.NS): 61 candles loaded via yfinance
+2026-04-01 10:48:28,365 [INFO] __main__:   ✅ ICICIBANK: 61 candles loaded
+2026-04-01 10:48:28,365 [INFO] __main__:   Loading data for SBIN...
+2026-04-01 10:48:28,466 [INFO] angelone_client: 📊 SBIN (SBIN.NS): 61 candles loaded via yfinance
+2026-04-01 10:48:28,466 [INFO] __main__:   ✅ SBIN: 61 candles loaded
+2026-04-01 10:48:28,466 [INFO] __main__:   Loading data for TATAMOTORS...
+2026-04-01 10:48:29,337 [ERROR] yfinance: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TTM.NS"}}}
+2026-04-01 10:48:29,437 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 10:48:29,438 [ERROR] angelone_client: No data from yfinance for TTM.NS
+2026-04-01 10:48:29,438 [WARNING] __main__:   ⚠️ TATAMOTORS: No data received
+2026-04-01 10:48:29,438 [INFO] __main__:   Loading data for ITC...
+2026-04-01 10:48:29,526 [INFO] angelone_client: 📊 ITC (ITC.NS): 61 candles loaded via yfinance
+2026-04-01 10:48:29,526 [INFO] __main__:   ✅ ITC: 61 candles loaded
+2026-04-01 10:48:29,526 [INFO] __main__:   Loading data for HINDUNILVR...
+2026-04-01 10:48:29,621 [INFO] angelone_client: 📊 HINDUNILVR (HINDUNILVR.NS): 61 candles loaded via yfinance
+2026-04-01 10:48:29,621 [INFO] __main__:   ✅ HINDUNILVR: 61 candles loaded
+2026-04-01 10:48:29,621 [INFO] __main__:   Loading data for BAJFINANCE...
+2026-04-01 10:48:29,706 [INFO] angelone_client: 📊 BAJFINANCE (BAJFINANCE.NS): 61 candles loaded via yfinance
+2026-04-01 10:48:29,706 [INFO] __main__:   ✅ BAJFINANCE: 61 candles loaded
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started server process [4084]
+INFO:     Waiting for application startup.
+2026-04-01 10:49:21,789 [INFO] __main__: 🚀 Starting Stock Signal Backend...
+2026-04-01 10:49:21,789 [INFO] __main__: 📡 Connecting to Angel One API...
+2026-04-01 10:49:22,070 [INFO] httpx: HTTP Request: POST https://apiconnect.angelone.in/rest/auth/angelbroking/user/v1/loginByPassword "HTTP/1.1 200 "
+2026-04-01 10:49:22,071 [INFO] angelone_client: ✅ Angel One login successful!
+2026-04-01 10:49:22,071 [INFO] __main__: ✅ Connected to Angel One (LTP) + yfinance (Historical)!
+2026-04-01 10:49:22,071 [INFO] __main__:   Loading data for NIFTY...
+2026-04-01 10:49:22,504 [INFO] angelone_client: 📊 NIFTY (^NSEI): 60 candles loaded via yfinance
+2026-04-01 10:49:22,505 [INFO] __main__:   ✅ NIFTY: 60 candles loaded
+2026-04-01 10:49:22,505 [INFO] __main__:   Loading data for BANKNIFTY...
+2026-04-01 10:49:22,566 [INFO] angelone_client: 📊 BANKNIFTY (^NSEBANK): 60 candles loaded via yfinance
+2026-04-01 10:49:22,567 [INFO] __main__:   ✅ BANKNIFTY: 60 candles loaded
+2026-04-01 10:49:22,567 [INFO] __main__:   Loading data for RELIANCE...
+2026-04-01 10:49:22,663 [INFO] angelone_client: 📊 RELIANCE (RELIANCE.NS): 61 candles loaded via yfinance
+2026-04-01 10:49:22,663 [INFO] __main__:   ✅ RELIANCE: 61 candles loaded
+2026-04-01 10:49:22,663 [INFO] __main__:   Loading data for TCS...
+2026-04-01 10:49:22,757 [INFO] angelone_client: 📊 TCS (TCS.NS): 61 candles loaded via yfinance
+2026-04-01 10:49:22,757 [INFO] __main__:   ✅ TCS: 61 candles loaded
+2026-04-01 10:49:22,757 [INFO] __main__:   Loading data for INFY...
+2026-04-01 10:49:22,870 [INFO] angelone_client: 📊 INFY (INFY.NS): 61 candles loaded via yfinance
+2026-04-01 10:49:22,870 [INFO] __main__:   ✅ INFY: 61 candles loaded
+2026-04-01 10:49:22,870 [INFO] __main__:   Loading data for HDFCBANK...
+2026-04-01 10:49:22,969 [INFO] angelone_client: 📊 HDFCBANK (HDFCBANK.NS): 61 candles loaded via yfinance
+2026-04-01 10:49:22,969 [INFO] __main__:   ✅ HDFCBANK: 61 candles loaded
+2026-04-01 10:49:22,969 [INFO] __main__:   Loading data for ICICIBANK...
+2026-04-01 10:49:23,072 [INFO] angelone_client: 📊 ICICIBANK (ICICIBANK.NS): 61 candles loaded via yfinance
+2026-04-01 10:49:23,072 [INFO] __main__:   ✅ ICICIBANK: 61 candles loaded
+2026-04-01 10:49:23,072 [INFO] __main__:   Loading data for SBIN...
+2026-04-01 10:49:23,168 [INFO] angelone_client: 📊 SBIN (SBIN.NS): 61 candles loaded via yfinance
+2026-04-01 10:49:23,168 [INFO] __main__:   ✅ SBIN: 61 candles loaded
+2026-04-01 10:49:23,168 [INFO] __main__:   Loading data for TATAMOTORS...
+2026-04-01 10:49:23,820 [ERROR] yfinance: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TTM.NS"}}}
+2026-04-01 10:49:23,917 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 10:49:23,917 [ERROR] angelone_client: No data from yfinance for TTM.NS
+2026-04-01 10:49:23,917 [WARNING] __main__:   ⚠️ TATAMOTORS: No data received
+2026-04-01 10:49:23,917 [INFO] __main__:   Loading data for ITC...
+2026-04-01 10:49:24,019 [INFO] angelone_client: 📊 ITC (ITC.NS): 61 candles loaded via yfinance
+2026-04-01 10:49:24,020 [INFO] __main__:   ✅ ITC: 61 candles loaded
+2026-04-01 10:49:24,020 [INFO] __main__:   Loading data for HINDUNILVR...
+2026-04-01 10:49:24,115 [INFO] angelone_client: 📊 HINDUNILVR (HINDUNILVR.NS): 61 candles loaded via yfinance
+2026-04-01 10:49:24,115 [INFO] __main__:   ✅ HINDUNILVR: 61 candles loaded
+2026-04-01 10:49:24,115 [INFO] __main__:   Loading data for BAJFINANCE...
+2026-04-01 10:49:24,210 [INFO] angelone_client: 📊 BAJFINANCE (BAJFINANCE.NS): 61 candles loaded via yfinance
+2026-04-01 10:49:24,210 [INFO] __main__:   ✅ BAJFINANCE: 61 candles loaded
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57194 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57206 - "GET /signal/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42566 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42580 - "GET /signal/NIFTY HTTP/1.1" 200 OK
+2026-04-01 10:49:46,755 [ERROR] yfinance: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TTM.NS"}}}
+2026-04-01 10:49:46,803 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 10:49:46,804 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:42594 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 10:54:02,424 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 10:54:02,425 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     21.0.0.1:0 - "GET /scan-all?XTransformPort=8000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49970 - "GET /health HTTP/1.1" 200 OK
+2026-04-01 10:55:26,196 [INFO] angelone_client: 📊 HDFCBANK (HDFCBANK.NS): 61 candles loaded via yfinance
+INFO:     127.0.0.1:49976 - "GET /signal/HDFCBANK HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53492 - "GET /status HTTP/1.1" 200 OK
+2026-04-01 10:56:10,973 [INFO] angelone_client: 📊 NIFTY (^NSEI): 60 candles loaded via yfinance
+2026-04-01 10:56:11,041 [INFO] angelone_client: 📊 BANKNIFTY (^NSEBANK): 60 candles loaded via yfinance
+2026-04-01 10:56:11,159 [INFO] angelone_client: 📊 RELIANCE (RELIANCE.NS): 61 candles loaded via yfinance
+2026-04-01 10:56:11,248 [INFO] angelone_client: 📊 TCS (TCS.NS): 61 candles loaded via yfinance
+2026-04-01 10:56:11,343 [INFO] angelone_client: 📊 INFY (INFY.NS): 61 candles loaded via yfinance
+2026-04-01 10:56:11,438 [INFO] angelone_client: 📊 ICICIBANK (ICICIBANK.NS): 61 candles loaded via yfinance
+2026-04-01 10:56:11,544 [INFO] angelone_client: 📊 SBIN (SBIN.NS): 61 candles loaded via yfinance
+2026-04-01 10:56:11,545 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 10:56:11,546 [ERROR] angelone_client: No data from yfinance for TTM.NS
+2026-04-01 10:56:11,642 [INFO] angelone_client: 📊 ITC (ITC.NS): 61 candles loaded via yfinance
+2026-04-01 10:56:11,740 [INFO] angelone_client: 📊 HINDUNILVR (HINDUNILVR.NS): 61 candles loaded via yfinance
+2026-04-01 10:56:11,828 [INFO] angelone_client: 📊 BAJFINANCE (BAJFINANCE.NS): 61 candles loaded via yfinance
+INFO:     127.0.0.1:53500 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 10:57:35,732 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 10:57:35,732 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     21.0.0.1:0 - "GET /scan-all?XTransformPort=8000 HTTP/1.1" 200 OK
+2026-04-01 11:11:48,840 [INFO] angelone_client: 📊 NIFTY (^NSEI): 60 candles loaded via yfinance
+2026-04-01 11:11:48,921 [INFO] angelone_client: 📊 BANKNIFTY (^NSEBANK): 60 candles loaded via yfinance
+2026-04-01 11:11:49,043 [INFO] angelone_client: 📊 RELIANCE (RELIANCE.NS): 61 candles loaded via yfinance
+2026-04-01 11:11:49,136 [INFO] angelone_client: 📊 TCS (TCS.NS): 61 candles loaded via yfinance
+2026-04-01 11:11:49,224 [INFO] angelone_client: 📊 INFY (INFY.NS): 61 candles loaded via yfinance
+2026-04-01 11:11:49,326 [INFO] angelone_client: 📊 HDFCBANK (HDFCBANK.NS): 61 candles loaded via yfinance
+2026-04-01 11:11:49,412 [INFO] angelone_client: 📊 ICICIBANK (ICICIBANK.NS): 61 candles loaded via yfinance
+2026-04-01 11:11:49,515 [INFO] angelone_client: 📊 SBIN (SBIN.NS): 61 candles loaded via yfinance
+2026-04-01 11:11:49,516 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:11:49,516 [ERROR] angelone_client: No data from yfinance for TTM.NS
+2026-04-01 11:11:49,622 [INFO] angelone_client: 📊 ITC (ITC.NS): 61 candles loaded via yfinance
+2026-04-01 11:11:49,731 [INFO] angelone_client: 📊 HINDUNILVR (HINDUNILVR.NS): 61 candles loaded via yfinance
+2026-04-01 11:11:49,808 [INFO] angelone_client: 📊 BAJFINANCE (BAJFINANCE.NS): 61 candles loaded via yfinance
+INFO:     127.0.0.1:45552 - "GET /scan-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45568 - "GET /health HTTP/1.1" 200 OK
+2026-04-01 11:11:53,592 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:11:53,592 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:45552 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:17:11,668 [INFO] angelone_client: 📊 NIFTY (^NSEI): 60 candles loaded via yfinance
+2026-04-01 11:17:11,728 [INFO] angelone_client: 📊 BANKNIFTY (^NSEBANK): 60 candles loaded via yfinance
+2026-04-01 11:17:11,963 [INFO] angelone_client: 📊 RELIANCE (RELIANCE.NS): 61 candles loaded via yfinance
+2026-04-01 11:17:12,053 [INFO] angelone_client: 📊 TCS (TCS.NS): 61 candles loaded via yfinance
+2026-04-01 11:17:12,150 [INFO] angelone_client: 📊 INFY (INFY.NS): 61 candles loaded via yfinance
+2026-04-01 11:17:12,249 [INFO] angelone_client: 📊 HDFCBANK (HDFCBANK.NS): 61 candles loaded via yfinance
+2026-04-01 11:17:12,332 [INFO] angelone_client: 📊 ICICIBANK (ICICIBANK.NS): 61 candles loaded via yfinance
+2026-04-01 11:17:12,434 [INFO] angelone_client: 📊 SBIN (SBIN.NS): 61 candles loaded via yfinance
+2026-04-01 11:17:12,435 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:17:12,435 [ERROR] angelone_client: No data from yfinance for TTM.NS
+2026-04-01 11:17:12,539 [INFO] angelone_client: 📊 ITC (ITC.NS): 61 candles loaded via yfinance
+2026-04-01 11:17:12,649 [INFO] angelone_client: 📊 HINDUNILVR (HINDUNILVR.NS): 61 candles loaded via yfinance
+2026-04-01 11:17:12,735 [INFO] angelone_client: 📊 BAJFINANCE (BAJFINANCE.NS): 61 candles loaded via yfinance
+INFO:     127.0.0.1:48190 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:17:13,848 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:17:13,848 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:48190 - "GET /scan-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48194 - "GET /health HTTP/1.1" 200 OK
+2026-04-01 11:17:52,260 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:17:52,260 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:46264 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:18:03,150 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:18:03,150 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:33376 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:18:34,678 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:18:34,678 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:35372 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:21:11,909 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:21:11,909 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:41266 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:22:27,645 [INFO] angelone_client: 📊 NIFTY (^NSEI): 60 candles loaded via yfinance
+2026-04-01 11:22:27,700 [INFO] angelone_client: 📊 BANKNIFTY (^NSEBANK): 60 candles loaded via yfinance
+2026-04-01 11:22:27,787 [INFO] angelone_client: 📊 RELIANCE (RELIANCE.NS): 61 candles loaded via yfinance
+2026-04-01 11:22:27,866 [INFO] angelone_client: 📊 TCS (TCS.NS): 61 candles loaded via yfinance
+2026-04-01 11:22:27,958 [INFO] angelone_client: 📊 INFY (INFY.NS): 61 candles loaded via yfinance
+2026-04-01 11:22:28,043 [INFO] angelone_client: 📊 HDFCBANK (HDFCBANK.NS): 61 candles loaded via yfinance
+2026-04-01 11:22:28,127 [INFO] angelone_client: 📊 ICICIBANK (ICICIBANK.NS): 61 candles loaded via yfinance
+2026-04-01 11:22:28,227 [INFO] angelone_client: 📊 SBIN (SBIN.NS): 61 candles loaded via yfinance
+2026-04-01 11:22:28,228 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:22:28,228 [ERROR] angelone_client: No data from yfinance for TTM.NS
+2026-04-01 11:22:28,328 [INFO] angelone_client: 📊 ITC (ITC.NS): 61 candles loaded via yfinance
+2026-04-01 11:22:28,423 [INFO] angelone_client: 📊 HINDUNILVR (HINDUNILVR.NS): 61 candles loaded via yfinance
+2026-04-01 11:22:28,514 [INFO] angelone_client: 📊 BAJFINANCE (BAJFINANCE.NS): 61 candles loaded via yfinance
+INFO:     127.0.0.1:53824 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:22:39,326 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:22:39,327 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:36238 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:23:07,528 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:23:07,528 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:35006 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:23:42,442 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:23:42,443 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:39766 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:28:10,450 [INFO] angelone_client: 📊 NIFTY (^NSEI): 60 candles loaded via yfinance
+2026-04-01 11:28:10,521 [INFO] angelone_client: 📊 BANKNIFTY (^NSEBANK): 60 candles loaded via yfinance
+2026-04-01 11:28:10,620 [INFO] angelone_client: 📊 RELIANCE (RELIANCE.NS): 61 candles loaded via yfinance
+2026-04-01 11:28:10,711 [INFO] angelone_client: 📊 TCS (TCS.NS): 61 candles loaded via yfinance
+2026-04-01 11:28:10,803 [INFO] angelone_client: 📊 INFY (INFY.NS): 61 candles loaded via yfinance
+2026-04-01 11:28:10,893 [INFO] angelone_client: 📊 HDFCBANK (HDFCBANK.NS): 61 candles loaded via yfinance
+2026-04-01 11:28:10,981 [INFO] angelone_client: 📊 ICICIBANK (ICICIBANK.NS): 61 candles loaded via yfinance
+2026-04-01 11:28:11,078 [INFO] angelone_client: 📊 SBIN (SBIN.NS): 61 candles loaded via yfinance
+2026-04-01 11:28:11,079 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:28:11,079 [ERROR] angelone_client: No data from yfinance for TTM.NS
+2026-04-01 11:28:11,178 [INFO] angelone_client: 📊 ITC (ITC.NS): 61 candles loaded via yfinance
+2026-04-01 11:28:11,277 [INFO] angelone_client: 📊 HINDUNILVR (HINDUNILVR.NS): 61 candles loaded via yfinance
+2026-04-01 11:28:11,360 [INFO] angelone_client: 📊 BAJFINANCE (BAJFINANCE.NS): 61 candles loaded via yfinance
+INFO:     127.0.0.1:51454 - "GET /scan-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50940 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33322 - "GET /health HTTP/1.1" 200 OK
+2026-04-01 11:30:29,910 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:30:29,911 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:36028 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:30:53,658 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:30:53,659 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:42012 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:31:20,286 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:31:20,286 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:40814 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:31:40,646 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:31:40,646 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:53338 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:32:17,976 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:32:17,976 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:38020 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:32:43,147 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:32:43,148 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:54270 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:33:35,854 [INFO] angelone_client: 📊 NIFTY (^NSEI): 60 candles loaded via yfinance
+2026-04-01 11:33:35,921 [INFO] angelone_client: 📊 BANKNIFTY (^NSEBANK): 60 candles loaded via yfinance
+2026-04-01 11:33:36,015 [INFO] angelone_client: 📊 RELIANCE (RELIANCE.NS): 61 candles loaded via yfinance
+2026-04-01 11:33:36,111 [INFO] angelone_client: 📊 TCS (TCS.NS): 61 candles loaded via yfinance
+2026-04-01 11:33:36,218 [INFO] angelone_client: 📊 INFY (INFY.NS): 61 candles loaded via yfinance
+2026-04-01 11:33:36,321 [INFO] angelone_client: 📊 HDFCBANK (HDFCBANK.NS): 61 candles loaded via yfinance
+2026-04-01 11:33:36,416 [INFO] angelone_client: 📊 ICICIBANK (ICICIBANK.NS): 61 candles loaded via yfinance
+2026-04-01 11:33:36,523 [INFO] angelone_client: 📊 SBIN (SBIN.NS): 61 candles loaded via yfinance
+2026-04-01 11:33:36,524 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:33:36,525 [ERROR] angelone_client: No data from yfinance for TTM.NS
+2026-04-01 11:33:36,633 [INFO] angelone_client: 📊 ITC (ITC.NS): 61 candles loaded via yfinance
+2026-04-01 11:33:36,736 [INFO] angelone_client: 📊 HINDUNILVR (HINDUNILVR.NS): 61 candles loaded via yfinance
+2026-04-01 11:33:36,837 [INFO] angelone_client: 📊 BAJFINANCE (BAJFINANCE.NS): 61 candles loaded via yfinance
+INFO:     127.0.0.1:40770 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:33:41,444 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:33:41,445 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:54860 - "GET /scan-all HTTP/1.1" 200 OK
+2026-04-01 11:34:12,829 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:34:12,829 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:37896 - "GET /scan-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55402 - "GET /signal/NIFTY HTTP/1.1" 200 OK
+2026-04-01 11:35:12,994 [ERROR] yfinance: $TTM.NS: possibly delisted; no timezone found
+2026-04-01 11:35:12,994 [ERROR] angelone_client: No data from yfinance for TTM.NS
+INFO:     127.0.0.1:56824 - "GET /scan-all HTTP/1.1" 200 OK

@@ -1,0 +1,40 @@
+{
+  "nifty": {
+    "symbol": "NIFTY",
+    "current_price": 22713.1,
+    "expiry": "07-Apr-2026",
+    "atm_strike": 22700.0,
+    "call": {
+      "symbol": "NIFTY07APR2622700CE",
+      "token": "40742",
+      "name": "NIFTY"
+    },
+    "put": {
+      "symbol": "NIFTY07APR2622700PE",
+      "token": "40745",
+      "name": "NIFTY"
+    }
+  },
+  "banknifty": {
+    "symbol": "BANKNIFTY",
+    "current_price": 51548.75,
+    "expiry": "28-Apr-2026",
+    "atm_strike": 51500.0,
+    "call": {
+      "symbol": "BANKNIFTY28APR2651500CE",
+      "token": "67424",
+      "name": "BANKNIFTY"
+    },
+    "put": {
+      "symbol": "BANKNIFTY28APR2651500PE",
+      "token": "67425",
+      "name": "BANKNIFTY"
+    }
+  },
+  "config_dict": {
+    "NIFTY07APR2622700CE": "40742",
+    "NIFTY07APR2622700PE": "40745",
+    "BANKNIFTY28APR2651500CE": "67424",
+    "BANKNIFTY28APR2651500PE": "67425"
+  }
+}

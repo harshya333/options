@@ -1,0 +1,9 @@
+{
+  "name": "trading-signal-service",
+  "version": "1.0.0",
+  "description": "Algo Trading Signal System - TypeScript Backend",
+  "main": "index.ts",
+  "scripts": {
+    "dev": "bun --hot index.ts"
+  }
+}
